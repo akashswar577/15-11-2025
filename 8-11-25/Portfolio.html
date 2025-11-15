@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akash Portfolio • Home</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- JS File -->
+    <script defer src="script.js"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-white dark:bg-gray-900 dark:text-white transition-all">
+
+<!-- ======================= NAVBAR ========================= -->
+<nav id="navbar"
+    class="w-full fixed top-0 left-0 bg-white dark:bg-gray-800 shadow z-50 transition-all">
+    <div class="max-w-6xl mx-auto px-5 flex items-center justify-between py-4">
+        <!-- Logo -->
+        <h1 class="text-2xl font-bold">Akash</h1>
+
+        <!-- Menu -->
+        <ul class="hidden md:flex space-x-8 font-semibold">
+            <li><a href="index.html" class="hover:text-blue-500">Home</a></li>
+            <li><a href="About.html" class="hover:text-blue-500">About</a></li>
+            <li><a href="Bolg.html" class="hover:text-blue-500">Services</a></li>
+            <li><a href="Portfolio.html" class="hover:text-blue-500">Portfolio</a></li>
+            <li><a href="Contact.html" class="hover:text-blue-500">Contact</a></li>
+        </ul>
+
+        <!-- Dark Mode Toggle -->
+        <button id="themeToggle"
+            class="p-2 bg-gray-200 dark:bg-gray-700 rounded-full text-xl">
+            🌙
+        </button>
+    </div>
+</nav>
+<!-- Main Content -->
+  <div class="container mx-auto p-6">
+
+    <!-- Portfolio Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Project 1 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="https://image.freepik.com/free-photo/portrait-handsome-man-workplace_23-2148035489.jpg" alt="Project 1" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Project Title 1</h3>
+          <p class="text-gray-600 mb-4">A web application built using React, Tailwind CSS, and Node.js.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Details / Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="https://image.freepik.com/free-photo/young-businessman-having-laptop_23-2148059262.jpg" alt="Project 2" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Project Title 2</h3>
+          <p class="text-gray-600 mb-4">A mobile app built with Flutter for cross-platform development.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Details / Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="https://image.freepik.com/free-photo/beautiful-woman-coding-programming-computer_23-2148295370.jpg" alt="Project 3" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Project Title 3</h3>
+          <p class="text-gray-600 mb-4">A blogging platform built with Django and React.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Details / Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="https://image.freepik.com/free-photo/successful-programmer-working-code-writing-programming-coding_23-2148330807.jpg" alt="Project 4" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Project Title 4</h3>
+          <p class="text-gray-600 mb-4">A custom WordPress theme for a creative portfolio website.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Details / Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="https://image.freepik.com/free-photo/young-business-woman-start-up-technology-concept_23-2148023619.jpg" alt="Project 5" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Project Title 5</h3>
+          <p class="text-gray-600 mb-4">A full-stack e-commerce website built with Node.js, Express, and MongoDB.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Details / Live Demo</a>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="https://image.freepik.com/free-photo/young-woman-programming-website-development-computer_23-2148261340.jpg" alt="Project 6" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-semibold mb-2">Project Title 6</h3>
+          <p class="text-gray-600 mb-4">A personal finance tracker built using Angular and Firebase.</p>
+          <a href="#" class="text-blue-600 hover:underline">View Details / Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+
+</body>
+<!-- ======================= FOOTER ========================= -->
+<footer class="py-6 bg-gray-900 text-white text-center">
+    <div class="space-x-6 text-xl">
+        <a href="#" class="hover:text-blue-400">🌐</a>
+        <a href="#" class="hover:text-blue-400">🐦</a>
+        <a href="#" class="hover:text-blue-400">📸</a>
+    </div>
+    <p class="mt-3 text-sm">© 2025 Akash Portfolio. All Rights Reserved.</p>
+</footer>
+
+
+</html>

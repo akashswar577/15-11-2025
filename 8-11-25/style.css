@@ -1,0 +1,16 @@
+// bolg 
+ <script>
+    // Function to toggle visibility of the full post content
+    function toggleContent(postId) {
+      const post = document.getElementById(postId);
+      const button = document.getElementById(`btn-${postId}`);
+
+      if (post.style.display === "none") {
+        post.style.display = "block";
+        button.textContent = "Read Less";
+      } else {
+        post.style.display = "none";
+        button.textContent = "Read More";
+      }
+    }
+  </script>
